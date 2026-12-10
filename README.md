@@ -12,7 +12,7 @@ Hands-on experience with network security monitoring using Malcolm, Zeek and Sur
 
 [Repository](https://github.com/gurevsergey/mtcap) · [Operator guide](https://github.com/gurevsergey/mtcap/blob/main/docs/operator-guide.ru.md)
 
-<a href="https://github.com/gurevsergey/path-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v4-path-engine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v4-path-engine-light.svg"><img src="assets/profile-v4-path-engine-dark.svg" alt="path-engine — Go, forward and reverse network path reconstruction and read-only routing audit" width="100%"></picture></a>
+<a href="https://github.com/gurevsergey/path-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v5-path-engine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v5-path-engine-light.svg"><img src="assets/profile-v5-path-engine-dark.svg" alt="path-engine — multi-hop decision trace with illustrative routing, mangle, firewall, NAT and NetFlow evidence scenarios" width="100%"></picture></a>
 
 [Repository](https://github.com/gurevsergey/path-engine)
 
