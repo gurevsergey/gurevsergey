@@ -20,4 +20,12 @@ Hands-on experience with network security monitoring using Malcolm, Zeek and Sur
 
 <p><a href="https://github.com/gurevsergey/next-hop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-next-hop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-next-hop-light.svg"><img src="assets/profile-v3-next-hop-dark.svg" alt="next-hop — Linux routing control, Rust and nftables" width="48%"></picture></a> <a href="https://github.com/gurevsergey/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-dotfiles-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-dotfiles-light.svg"><img src="assets/profile-v3-dotfiles-dark.svg" alt="dotfiles — Arch Linux and Hyprland engineering workstation" width="48%"></picture></a></p>
 
+### Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img src="assets/streak-dark.svg" width="100%" alt="GitHub contributions, current and longest streak over the last 365 days">
+</picture>
+
 Reliability · Observability · Automation — [Website](https://trackedpacert.me)
