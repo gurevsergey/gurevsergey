@@ -1,45 +1,21 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-hero-light.svg">
-  <img src="assets/profile-v2-hero-dark.svg" alt="Sergei Gurev — Network & Infrastructure Engineer; MikroTik MTCNA and MTCRE" width="100%">
-</picture>
-
-Building reliable networks, making traffic paths observable, and developing tools for infrastructure operations.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-hero-light.svg"><img src="assets/profile-v3-hero-dark.svg" alt="Sergei Gurev — Network and Infrastructure Engineer. MTCNA and MTCRE." width="100%"></picture>
 
 ### Engineering domains
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-domains-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-domains-light.svg">
-  <img src="assets/profile-v2-domains-dark.svg" alt="Networking: routing, switching, VLANs, VPN, RouterOS. Observability: Prometheus, Grafana, NetFlow, Wireshark. Linux: systemd, nftables, Docker. Automation: Ansible, RouterOS API, NetBox, Git." width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-domains-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-domains-light.svg"><img src="assets/profile-v3-domains-dark.svg" alt="Networking: routing, switching, VPN, RouterOS, OSPF, BGP. Observability: metrics, logs, traffic, Prometheus, Grafana, NetFlow. Linux systems: systemd, nftables, Docker. Automation: Ansible, NetBox, Git." width="100%"></picture>
 
 ### Selected engineering projects
 
-<a href="https://github.com/gurevsergey/mtcap">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-mtcap-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-mtcap-light.svg">
-  <img src="assets/profile-v2-mtcap-dark.svg" alt="mtcap — Rust packet capture: RouterOS, TZSP, PCAP and Wireshark" width="100%">
-</picture>
-</a>
+<a href="https://github.com/gurevsergey/mtcap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-mtcap-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-mtcap-light.svg"><img src="assets/profile-v3-mtcap-dark.svg" alt="mtcap — Rust packet capture for MikroTik, with illustrative DHCP and ICMP capture" width="100%"></picture></a>
 
 [Repository](https://github.com/gurevsergey/mtcap) · [Operator guide](https://github.com/gurevsergey/mtcap/blob/main/docs/operator-guide.ru.md)
 
-<a href="https://github.com/gurevsergey/path-engine">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-path-engine-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-path-engine-light.svg">
-  <img src="assets/profile-v2-path-engine-dark.svg" alt="path-engine — Go, historical network path reconstruction and read-only routing audit" width="100%">
-</picture>
-</a>
+<a href="https://github.com/gurevsergey/path-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-path-engine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-path-engine-light.svg"><img src="assets/profile-v3-path-engine-dark.svg" alt="path-engine — Go, forward and reverse network path reconstruction and read-only routing audit" width="100%"></picture></a>
 
 [Repository](https://github.com/gurevsergey/path-engine)
 
 ### Other projects
 
-| [next-hop](https://github.com/gurevsergey/next-hop) | [dotfiles](https://github.com/gurevsergey/dotfiles) |
-| :--- | :--- |
-| Linux routing control, failover and nftables | Arch Linux / Hyprland engineering workstation |
+<p><a href="https://github.com/gurevsergey/next-hop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-next-hop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-next-hop-light.svg"><img src="assets/profile-v3-next-hop-dark.svg" alt="next-hop — Linux routing control, Rust and nftables" width="48%"></picture></a> <a href="https://github.com/gurevsergey/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3-dotfiles-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-v3-dotfiles-light.svg"><img src="assets/profile-v3-dotfiles-dark.svg" alt="dotfiles — Arch Linux and Hyprland engineering workstation" width="48%"></picture></a></p>
 
-<sub>RELIABILITY / OBSERVABILITY / AUTOMATION · <a href="https://trackedpacert.me">Website</a></sub>
+Reliability · Observability · Automation — [Website](https://trackedpacert.me)
