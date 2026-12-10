@@ -1,47 +1,68 @@
-## 🌐 Network Engineer
+<sub>NETWORKS / SYSTEMS / INFRASTRUCTURE</sub>
 
-### 🛠 Tech Stack
+# Sergei Gurev
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![NetBox](https://img.shields.io/badge/NetBox-00857D?style=for-the-badge)
-![nftables](https://img.shields.io/badge/nftables-4B5563?style=for-the-badge)
-![systemd](https://img.shields.io/badge/systemd-2F855A?style=for-the-badge)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![fish](https://img.shields.io/badge/fish-34C534?style=for-the-badge&logo=fishshell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)
+**Network & Infrastructure Engineer**
 
-### ⭐ Featured
+Building reliable networks, making traffic paths observable, and developing tools for infrastructure operations.
 
-<a href="https://github.com/gurevsergey/mtcap">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/mtcap-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/mtcap-light.svg">
-    <img src="assets/mtcap-dark.svg" width="100%" alt="mtcap: live packet capture from MikroTik routers into Wireshark, with a terminal demo of a DNS capture">
-  </picture>
-</a>
+MikroTik MTCNA · MTCRE
 
-### 📦 Projects
+---
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[mtcap](https://github.com/gurevsergey/mtcap)** | Live packet capture from MikroTik routers into Wireshark: starts the sniffer over the API, unwraps TZSP, ships filter presets and capture reports | Rust, RouterOS API, tshark |
-| **[next-hop](https://github.com/gurevsergey/next-hop)** | `hop`, a command-line location switcher with per-app routing, failover and a kill switch | Rust, nftables, systemd |
-| **[dotfiles](https://github.com/gurevsergey/dotfiles)** | My Arch Linux desktop on Hyprland with Waybar, kitty, fish, rofi, Neovim and tmux, plus guides to the tmux and Neovim setup | Lua, shell, Python |
+## Engineering domains
 
-### 📊 GitHub Stats
+| Domain | Focus |
+| :--- | :--- |
+| Networking | Routing, switching, VLANs, VPNs, RouterOS |
+| Observability | Prometheus, Grafana, NetFlow, Wireshark |
+| Linux systems | Linux, systemd, nftables, Docker |
+| Automation | Ansible, RouterOS API, NetBox, Git |
 
-<picture>
-  <source srcset="https://streak-stats.demolab.com/?user=gurevsergey&card_width=420&theme=tokyonight" media="(prefers-color-scheme: dark)">
-  <source srcset="https://streak-stats.demolab.com/?user=gurevsergey&card_width=420" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)">
-  <img src="https://streak-stats.demolab.com/?user=gurevsergey&card_width=420&theme=tokyonight" alt="Contribution streak">
-</picture>
+---
+
+## Featured engineering projects
+
+### [01 / mtcap](https://github.com/gurevsergey/mtcap)
+
+<sub>RUST · PACKET ANALYSIS · ROUTEROS</sub>
+
+Capture live traffic from MikroTik routers and inspect it on a Linux workstation. Manage the remote sniffer, decode TZSP streams and save standard PCAP files for analysis.
+
+```text
+RouterOS ── TZSP ──► mtcap ── PCAP ──► Wireshark / tshark
+```
+
+[![mtcap terminal showing DHCP and path MTU analysis](https://raw.githubusercontent.com/gurevsergey/mtcap/main/docs/screenshots/capture.png)](https://github.com/gurevsergey/mtcap)
+
+[Repository](https://github.com/gurevsergey/mtcap) · [Operator guide](https://github.com/gurevsergey/mtcap/blob/main/docs/operator-guide.ru.md)
+
+### [02 / path-engine](https://github.com/gurevsergey/path-engine)
+
+<sub>GO · NETWORK OBSERVABILITY · ROUTING AUDIT</sub>
+
+Reconstruct forward and reverse network paths across MikroTik routers and switches. Inspect historical routing decisions, VLANs, tunnels, firewall and NAT behavior without modifying network devices.
+
+```text
+Network telemetry ──► Prometheus ──► path-engine ──► Grafana
+```
+
+[Repository](https://github.com/gurevsergey/path-engine)
+
+---
+
+## Other projects
+
+**[next-hop](https://github.com/gurevsergey/next-hop)** · Rust / Linux
+
+Command-line routing control with per-application policies, connection failover and an nftables kill switch.
+
+**[dotfiles](https://github.com/gurevsergey/dotfiles)** · Arch Linux / Hyprland
+
+A cohesive Linux engineering workstation, including terminal, editor, desktop and network workflow configurations.
+
+---
+
+<sub>RELIABILITY / OBSERVABILITY / AUTOMATION</sub>
+
+[Website](https://trackedpacert.me)
