@@ -1,68 +1,45 @@
-<sub>NETWORKS / SYSTEMS / INFRASTRUCTURE</sub>
-
-# Sergei Gurev
-
-**Network & Infrastructure Engineer**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-hero-light.svg">
+  <img src="assets/profile-v2-hero-dark.svg" alt="Sergei Gurev — Network & Infrastructure Engineer; MikroTik MTCNA and MTCRE" width="100%">
+</picture>
 
 Building reliable networks, making traffic paths observable, and developing tools for infrastructure operations.
 
-MikroTik MTCNA · MTCRE
+### Engineering domains
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-domains-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-domains-light.svg">
+  <img src="assets/profile-v2-domains-dark.svg" alt="Networking: routing, switching, VLANs, VPN, RouterOS. Observability: Prometheus, Grafana, NetFlow, Wireshark. Linux: systemd, nftables, Docker. Automation: Ansible, RouterOS API, NetBox, Git." width="100%">
+</picture>
 
-## Engineering domains
+### Selected engineering projects
 
-| Domain | Focus |
-| :--- | :--- |
-| Networking | Routing, switching, VLANs, VPNs, RouterOS |
-| Observability | Prometheus, Grafana, NetFlow, Wireshark |
-| Linux systems | Linux, systemd, nftables, Docker |
-| Automation | Ansible, RouterOS API, NetBox, Git |
-
----
-
-## Featured engineering projects
-
-### [01 / mtcap](https://github.com/gurevsergey/mtcap)
-
-<sub>RUST · PACKET ANALYSIS · ROUTEROS</sub>
-
-Capture live traffic from MikroTik routers and inspect it on a Linux workstation. Manage the remote sniffer, decode TZSP streams and save standard PCAP files for analysis.
-
-```text
-RouterOS ── TZSP ──► mtcap ── PCAP ──► Wireshark / tshark
-```
-
-[![mtcap terminal showing DHCP and path MTU analysis](https://raw.githubusercontent.com/gurevsergey/mtcap/main/docs/screenshots/capture.png)](https://github.com/gurevsergey/mtcap)
+<a href="https://github.com/gurevsergey/mtcap">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-mtcap-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-mtcap-light.svg">
+  <img src="assets/profile-v2-mtcap-dark.svg" alt="mtcap — Rust packet capture: RouterOS, TZSP, PCAP and Wireshark" width="100%">
+</picture>
+</a>
 
 [Repository](https://github.com/gurevsergey/mtcap) · [Operator guide](https://github.com/gurevsergey/mtcap/blob/main/docs/operator-guide.ru.md)
 
-### [02 / path-engine](https://github.com/gurevsergey/path-engine)
-
-<sub>GO · NETWORK OBSERVABILITY · ROUTING AUDIT</sub>
-
-Reconstruct forward and reverse network paths across MikroTik routers and switches. Inspect historical routing decisions, VLANs, tunnels, firewall and NAT behavior without modifying network devices.
-
-```text
-Network telemetry ──► Prometheus ──► path-engine ──► Grafana
-```
+<a href="https://github.com/gurevsergey/path-engine">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-path-engine-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-v2-path-engine-light.svg">
+  <img src="assets/profile-v2-path-engine-dark.svg" alt="path-engine — Go, historical network path reconstruction and read-only routing audit" width="100%">
+</picture>
+</a>
 
 [Repository](https://github.com/gurevsergey/path-engine)
 
----
+### Other projects
 
-## Other projects
+| [next-hop](https://github.com/gurevsergey/next-hop) | [dotfiles](https://github.com/gurevsergey/dotfiles) |
+| :--- | :--- |
+| Linux routing control, failover and nftables | Arch Linux / Hyprland engineering workstation |
 
-**[next-hop](https://github.com/gurevsergey/next-hop)** · Rust / Linux
-
-Command-line routing control with per-application policies, connection failover and an nftables kill switch.
-
-**[dotfiles](https://github.com/gurevsergey/dotfiles)** · Arch Linux / Hyprland
-
-A cohesive Linux engineering workstation, including terminal, editor, desktop and network workflow configurations.
-
----
-
-<sub>RELIABILITY / OBSERVABILITY / AUTOMATION</sub>
-
-[Website](https://trackedpacert.me)
+<sub>RELIABILITY / OBSERVABILITY / AUTOMATION · <a href="https://trackedpacert.me">Website</a></sub>
