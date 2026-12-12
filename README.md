@@ -11,6 +11,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-  <img src="assets/streak-dark.svg" width="100%" alt="GitHub activity over the last 365 days: contributions, current and longest streak, commits, issues, pull requests and code reviews">
+  <img src="assets/streak-dark.svg" width="100%" alt="GitHub activity over the lifetime of the account, with a recent 52-week chart: contributions, current and longest streak, commits, issues, pull requests and code reviews">
 </picture>
 
